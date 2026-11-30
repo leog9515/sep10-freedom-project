@@ -52,5 +52,14 @@ In this website I will be talking about
   * [Link to more source](https://pmc.ncbi.nlm.nih.gov/articles/PMC10919356/)
 
 ## Part B: possible future technology
-* Idea
-  * Detail
+* Bank watch
+  * This item would be a watch that you can check at any time to see how much money you spent in order to keep track of how much money is being spent at the casino.
+  * Could alert the user if too much is being spent at one time.
+  * Could allow the user to set a limit on how much they can spend at once and if they go over the watch could alert the user.
+  * Will beep continuously if the user set the watch to beep while within a three foot radius of a casino.
+  * Could also temporarily freeze the users bank account if the user has gone dangerously too far over the limit set for themselves.
+* Electronic chip pass
+  * This item would be an electronic chip that you could put into a slot machine where it would come out but with less monetary value but allow you to play the slot machine. (Similarly to a arcade token mixed with an arcade card)
+* Slot + claw machine
+  * This machine would be a mix of a slot machine and a claw machine where the user would pull down a lever (similarly to a slot machine) and a screen above would play a video of a wheel spinning with different amounts of strength for the claw machine and which ever the wheel lands on is the strength of the claw machine where the user would then use the claw to try and pick up certain rewards
+  * These rewards include stacks of cash, chips, gold bars and many different electronic device boxes.
