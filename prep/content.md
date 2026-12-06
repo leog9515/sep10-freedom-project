@@ -60,6 +60,11 @@ In this website I will be talking about
   * Could also temporarily freeze the users bank account if the user has gone dangerously too far over the limit set for themselves.
 * Electronic chip pass
   * This item would be an electronic chip that you could put into a slot machine where it would come out but with less monetary value but allow you to play the slot machine. (Similarly to a arcade token mixed with an arcade card)
+  * This item could be used at multiple casinos once bought and filled with money at one casino.
+  * It would also be water proof as well as dust resistance to ensure that the chip doesn't get damaged.
+  * would work for a multitude of of gambling machines.
 * Slot + claw machine
   * This machine would be a mix of a slot machine and a claw machine where the user would pull down a lever (similarly to a slot machine) and a screen above would play a video of a wheel spinning with different amounts of strength for the claw machine and which ever the wheel lands on is the strength of the claw machine where the user would then use the claw to try and pick up certain rewards
   * These rewards include stacks of cash, chips, gold bars and many different electronic device boxes.
+  * Would be compatible with the electronic chip pass.
+  * The owner of the casino could rig the slot machine part by making it more likely to land on the weak claw strength then the stronger one.
