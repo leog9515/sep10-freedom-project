@@ -68,3 +68,4 @@ In this website I will be talking about
   * These rewards include stacks of cash, chips, gold bars and many different electronic device boxes.
   * Would be compatible with the electronic chip pass.
   * The owner of the casino could rig the slot machine part by making it more likely to land on the weak claw strength then the stronger one.
+* Portable gambling 
