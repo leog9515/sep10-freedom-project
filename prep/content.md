@@ -28,6 +28,7 @@ In this website I will be talking about
 ##### Technology that helps the casinos / entices you to gamble
   * Card and roulette tables as well as automated tables alike are paired with LED display boards to showing recently delt cards and winning hands to entice players to join
   * Upgraded slot machines with either playable buttons or touch screen technology
+* ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5JhDuTNYBUdziIL_ZvT1jjc_mgQUMjdqt4vJxEfj4PA&s=10)
 * Cameras and RFID chips are used as additional layers of security facial recognition and to identify potential scammers to important guests 
   * RFID's let the security teams to know exact money amounts at every table in order to prevent chip theft as well as other things
   * (RFID stands for radio-frequency identification and is used to transfer data wirelessly)
@@ -38,6 +39,8 @@ In this website I will be talking about
 * Types of Slot Machines and Electronic Gaming Options
 * Progressive jackpot machines are machines that have a linked jackpot between multiple casinos or just one
   * A percentage of each wager increases the jackpot pool until someone wins the jackpot which can reach extreme amounts of money but requires a maximum amount to try and get the entire thing
+* ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLLz9p6k0YYg6eE3hNoT1fAGqXEGLSmgLdFTkehctEtw&s=10)
+
 *  Multi-Game Gambling Machines
   *  lets you choose multiple types of games on a single screen
   *  can include: reel-based games, card-style electronic games. and specialty bonus formats
@@ -68,4 +71,6 @@ In this website I will be talking about
   * These rewards include stacks of cash, chips, gold bars and many different electronic device boxes.
   * Would be compatible with the electronic chip pass.
   * The owner of the casino could rig the slot machine part by making it more likely to land on the weak claw strength then the stronger one.
-* Portable gambling 
+* Portable gambling machine
+  * A slot machine that fits in your pocket but when needed/wanting to gamble gust place it down press the button on the side and it will slowly expand to the size of a regular slot machine(good for transportation)
+  
